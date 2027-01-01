@@ -11,7 +11,7 @@
 
 **🤝 Open to collaborations, freelance projects, and innovative AI ventures!**
 
-[About](#-about-me) &nbsp;•&nbsp; [Onpoint](#-currently-at-onpoint) &nbsp;•&nbsp; [Tech](#%EF%B8%8F-tech-arsenal) &nbsp;•&nbsp; [Projects](#-featured-projects) &nbsp;•&nbsp; [Stats](#-github-analytics)
+[About](#user-content--about-me) &nbsp;•&nbsp; [Onpoint](#user-content--currently-at-onpoint) &nbsp;•&nbsp; [Tech](#user-content-%EF%B8%8F-tech-arsenal) &nbsp;•&nbsp; [Projects](#user-content--featured-projects) &nbsp;•&nbsp; [Stats](#user-content--github-analytics)
 
 </div>
 
