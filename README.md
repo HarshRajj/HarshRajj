@@ -66,6 +66,10 @@ Building a rewards and payments app across mobile, web and backend.
 
 ## 🚀 Featured Projects
 
+What happens when you talk to my [voice agent](https://github.com/HarshRajj/voice-ai-orch):
+
+<img src="assets/voice-agent.svg" width="100%" alt="Voice agent pipeline: listen with Deepgram, search with Pinecone, think with Llama 3.1, speak with Cartesia.">
+
 | Project | How it works | Stack |
 |---|---|---|
 | **[Hospital AI Assistant](https://github.com/HarshRajj/hospital-assistant)** | WebRTC voice agent and chat over a RAG knowledge base, with appointment booking by voice, text or UI | Next.js, FastAPI, LiveKit, LlamaIndex |

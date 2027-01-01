@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 170" role="img" aria-label="Voice agent pipeline: listen with Deepgram, search with Pinecone, think with Llama 3.1, speak with Cartesia.">
+  <style>
+    text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; text-anchor: middle; }
+    .step { font-size: 25px; font-weight: 600; fill: #f0f6fc; } .tool { font-size: 19px; fill: #9da7b3; }
+    .box { fill: #161b22; stroke: #30363d; stroke-width: 2; animation: active 8s infinite; animation-delay: var(--d, 0s); }
+    .icon { fill: none; stroke: #36bcf7; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+    .link { stroke: #30363d; stroke-width: 2; }
+    .dot { fill: #a371f7; opacity: 0; animation: travel 8s infinite; animation-delay: var(--d, 0s); }
+    @keyframes active { 0%, 26%, 100% { fill: #161b22; stroke: #30363d; } 4%, 21% { fill: #12303f; stroke: #36bcf7; } }
+    @keyframes travel { 0%, 18% { opacity: 0; transform: none; } 19% { opacity: 1; transform: none; } 26% { opacity: 1; transform: translateX(24px); } 27%, 100% { opacity: 0; transform: translateX(24px); } }
+    @media (prefers-reduced-motion: reduce) { .box, .dot { animation: none; } }
+  </style>
+  <rect x=".5" y=".5" width="799" height="169" rx="13.5" fill="#0d1117" stroke="#30363d"/>
+  <g style="--d:0s"><rect class="box" x="22" y="20" width="162" height="130" rx="12"/><g class="icon" transform="translate(103 54)"><path d="M-18 -5V5M-9 -12V12M0 -7V7M9 -14V14M18 -5V5"/></g><text class="step" x="103" y="106">Listen</text><text class="tool" x="103" y="132">Deepgram</text><path class="link" d="M188 85h28"/><circle class="dot" cx="190" cy="85" r="5"/></g>
+  <g style="--d:2s"><rect class="box" x="220" y="20" width="162" height="130" rx="12"/><g class="icon" transform="translate(301 54)"><circle cx="-3" cy="-3" r="10"/><path d="M5 5L14 14"/></g><text class="step" x="301" y="106">Search</text><text class="tool" x="301" y="132">Pinecone</text><path class="link" d="M386 85h28"/><circle class="dot" cx="388" cy="85" r="5"/></g>
+  <g style="--d:4s"><rect class="box" x="418" y="20" width="162" height="130" rx="12"/><g class="icon" transform="translate(499 54)"><path d="M-14 0h.01M0 0h.01M14 0h.01" stroke-width="8"/></g><text class="step" x="499" y="106">Think</text><text class="tool" x="499" y="132">Llama 3.1</text><path class="link" d="M584 85h28"/><circle class="dot" cx="586" cy="85" r="5"/></g>
+  <g style="--d:6s"><rect class="box" x="616" y="20" width="162" height="130" rx="12"/><g class="icon" transform="translate(697 54)"><path d="M-16 -5h7L0 -12V12L-9 5h-7zM7 -6a9 9 0 0 1 0 12M13 -11a17 17 0 0 1 0 22"/></g><text class="step" x="697" y="106">Speak</text><text class="tool" x="697" y="132">Cartesia</text></g>
+</svg>

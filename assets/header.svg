@@ -1,25 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" role="img" aria-label="Hey, I'm Harsh Raj. AI/ML Engineer and Full-Stack Developer.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" role="img" aria-label="Hey, I'm Harsh Raj. AI/ML Engineer and Full-Stack Developer.">
   <style>
     text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; text-anchor: middle; }
-    .name { font-size: 52px; font-weight: 700; fill: #f0f6fc; animation: rise .9s ease-out both; }
-    .role { font-size: 25px; fill: #36bcf7; opacity: 0; animation: role 12s infinite; }
-    .r2 { animation-delay: 4s; } .r3 { animation-delay: 8s; }
-    .wave { fill: #36bcf7; animation: drift 14s linear infinite; }
-    .back { opacity: .12; animation-duration: 22s; animation-direction: reverse; } .front { opacity: .22; }
+    .name { font-size: 52px; font-weight: 700; fill: #f0f6fc; animation: rise .9s ease-out both; animation-delay: var(--d, 0s); }
+    .role { font-size: 25px; fill: #36bcf7; opacity: 0; animation: role 12s infinite; animation-delay: var(--d, 0s); }
+    .r2 { --d: 4s; } .r3 { --d: 8s; }
+    .bar { transform-origin: bottom; opacity: .75; }
+    .bar { fill: url(#g); transform-box: fill-box; animation: beat 2s ease-in-out infinite alternate; animation-delay: var(--d, 0s); }
+    @keyframes beat { from { transform: scaleY(.25); } }
     @keyframes rise { from { opacity: 0; transform: translateY(14px); } }
     @keyframes role { 0% { opacity: 0; transform: translateY(8px); } 4%, 29% { opacity: 1; transform: none; } 33%, 100% { opacity: 0; } }
-    @keyframes drift { to { transform: translateX(-800px); } }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .r1 { opacity: 1; } }
   </style>
-  <clipPath id="card"><rect width="800" height="220" rx="14"/></clipPath>
+  <defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" x2="800" y1="0" y2="0"><stop stop-color="#36bcf7"/><stop offset="1" stop-color="#a371f7"/></linearGradient><clipPath id="card"><rect width="800" height="240" rx="14"/></clipPath></defs>
   <g clip-path="url(#card)">
-    <rect width="800" height="220" fill="#0d1117"/>
-    <path class="wave back" d="M0 172Q200 142 400 172T800 172T1200 172T1600 172V220H0Z"/>
-    <path class="wave front" d="M0 190Q200 168 400 190T800 190T1200 190T1600 190V220H0Z"/>
+    <rect width="800" height="240" fill="#0d1117"/>
+    <rect class="bar" x="4" y="233" width="8" height="10" rx="3" style="--d:-0.0s;animation-duration:1.4s"/>
+    <rect class="bar" x="20" y="200" width="8" height="43" rx="3" style="--d:-1.4s;animation-duration:2.4s"/>
+    <rect class="bar" x="36" y="181" width="8" height="62" rx="3" style="--d:-2.8s;animation-duration:2.0s"/>
+    <rect class="bar" x="52" y="181" width="8" height="62" rx="3" style="--d:-0.4s;animation-duration:1.6s"/>
+    <rect class="bar" x="68" y="198" width="8" height="45" rx="3" style="--d:-1.8s;animation-duration:2.6s"/>
+    <rect class="bar" x="84" y="221" width="8" height="22" rx="3" style="--d:-3.2s;animation-duration:2.2s"/>
+    <rect class="bar" x="100" y="230" width="8" height="13" rx="3" style="--d:-0.8s;animation-duration:1.8s"/>
+    <rect class="bar" x="116" y="229" width="8" height="14" rx="3" style="--d:-2.2s;animation-duration:1.4s"/>
+    <rect class="bar" x="132" y="226" width="8" height="17" rx="3" style="--d:-3.6s;animation-duration:2.4s"/>
+    <rect class="bar" x="148" y="213" width="8" height="30" rx="3" style="--d:-1.2s;animation-duration:2.0s"/>
+    <rect class="bar" x="164" y="210" width="8" height="33" rx="3" style="--d:-2.6s;animation-duration:1.6s"/>
+    <rect class="bar" x="180" y="223" width="8" height="20" rx="3" style="--d:-0.2s;animation-duration:2.6s"/>
+    <rect class="bar" x="196" y="217" width="8" height="26" rx="3" style="--d:-1.6s;animation-duration:2.2s"/>
+    <rect class="bar" x="212" y="188" width="8" height="55" rx="3" style="--d:-3.0s;animation-duration:1.8s"/>
+    <rect class="bar" x="228" y="171" width="8" height="72" rx="3" style="--d:-0.6s;animation-duration:1.4s"/>
+    <rect class="bar" x="244" y="174" width="8" height="69" rx="3" style="--d:-2.0s;animation-duration:2.4s"/>
+    <rect class="bar" x="260" y="196" width="8" height="47" rx="3" style="--d:-3.4s;animation-duration:2.0s"/>
+    <rect class="bar" x="276" y="229" width="8" height="14" rx="3" style="--d:-1.0s;animation-duration:1.6s"/>
+    <rect class="bar" x="292" y="209" width="8" height="34" rx="3" style="--d:-2.4s;animation-duration:2.6s"/>
+    <rect class="bar" x="308" y="197" width="8" height="46" rx="3" style="--d:-0.0s;animation-duration:2.2s"/>
+    <rect class="bar" x="324" y="202" width="8" height="41" rx="3" style="--d:-1.4s;animation-duration:1.8s"/>
+    <rect class="bar" x="340" y="217" width="8" height="26" rx="3" style="--d:-2.8s;animation-duration:1.4s"/>
+    <rect class="bar" x="356" y="230" width="8" height="13" rx="3" style="--d:-0.4s;animation-duration:2.4s"/>
+    <rect class="bar" x="372" y="232" width="8" height="11" rx="3" style="--d:-1.8s;animation-duration:2.0s"/>
+    <rect class="bar" x="388" y="221" width="8" height="22" rx="3" style="--d:-3.2s;animation-duration:1.6s"/>
+    <rect class="bar" x="404" y="203" width="8" height="40" rx="3" style="--d:-0.8s;animation-duration:2.6s"/>
+    <rect class="bar" x="420" y="190" width="8" height="53" rx="3" style="--d:-2.2s;animation-duration:2.2s"/>
+    <rect class="bar" x="436" y="193" width="8" height="50" rx="3" style="--d:-3.6s;animation-duration:1.8s"/>
+    <rect class="bar" x="452" y="215" width="8" height="28" rx="3" style="--d:-1.2s;animation-duration:1.4s"/>
+    <rect class="bar" x="468" y="218" width="8" height="25" rx="3" style="--d:-2.6s;animation-duration:2.4s"/>
+    <rect class="bar" x="484" y="187" width="8" height="56" rx="3" style="--d:-0.2s;animation-duration:2.0s"/>
+    <rect class="bar" x="500" y="172" width="8" height="71" rx="3" style="--d:-1.6s;animation-duration:1.6s"/>
+    <rect class="bar" x="516" y="178" width="8" height="65" rx="3" style="--d:-3.0s;animation-duration:2.6s"/>
+    <rect class="bar" x="532" y="200" width="8" height="43" rx="3" style="--d:-0.6s;animation-duration:2.2s"/>
+    <rect class="bar" x="548" y="227" width="8" height="16" rx="3" style="--d:-2.0s;animation-duration:1.8s"/>
+    <rect class="bar" x="564" y="221" width="8" height="22" rx="3" style="--d:-3.4s;animation-duration:1.4s"/>
+    <rect class="bar" x="580" y="218" width="8" height="25" rx="3" style="--d:-1.0s;animation-duration:2.4s"/>
+    <rect class="bar" x="596" y="228" width="8" height="15" rx="3" style="--d:-2.4s;animation-duration:2.0s"/>
+    <rect class="bar" x="612" y="226" width="8" height="17" rx="3" style="--d:-0.0s;animation-duration:1.6s"/>
+    <rect class="bar" x="628" y="222" width="8" height="21" rx="3" style="--d:-1.4s;animation-duration:2.6s"/>
+    <rect class="bar" x="644" y="233" width="8" height="10" rx="3" style="--d:-2.8s;animation-duration:2.2s"/>
+    <rect class="bar" x="660" y="210" width="8" height="33" rx="3" style="--d:-0.4s;animation-duration:1.8s"/>
+    <rect class="bar" x="676" y="186" width="8" height="57" rx="3" style="--d:-1.8s;animation-duration:1.4s"/>
+    <rect class="bar" x="692" y="174" width="8" height="69" rx="3" style="--d:-3.2s;animation-duration:2.4s"/>
+    <rect class="bar" x="708" y="182" width="8" height="61" rx="3" style="--d:-0.8s;animation-duration:2.0s"/>
+    <rect class="bar" x="724" y="209" width="8" height="34" rx="3" style="--d:-2.2s;animation-duration:1.6s"/>
+    <rect class="bar" x="740" y="223" width="8" height="20" rx="3" style="--d:-3.6s;animation-duration:2.6s"/>
+    <rect class="bar" x="756" y="195" width="8" height="48" rx="3" style="--d:-1.2s;animation-duration:2.2s"/>
+    <rect class="bar" x="772" y="185" width="8" height="58" rx="3" style="--d:-2.6s;animation-duration:1.8s"/>
+    <rect class="bar" x="788" y="193" width="8" height="50" rx="3" style="--d:-0.2s;animation-duration:1.4s"/>
   </g>
-  <rect x=".5" y=".5" width="799" height="219" rx="13.5" fill="none" stroke="#30363d"/>
-  <text class="name" x="400" y="92">Hey, I'm Harsh Raj</text>
-  <text class="role r1" x="400" y="134">AI/ML Engineer &amp; Full-Stack Developer</text>
-  <text class="role r2" x="400" y="134">React Native &amp; Native Android</text>
-  <text class="role r3" x="400" y="134">Real-Time Voice Agents &amp; RAG</text>
+  <rect x=".5" y=".5" width="799" height="239" rx="13.5" fill="none" stroke="#30363d"/>
+  <text class="name" x="400" y="88">Hey, I'm Harsh Raj</text>
+  <text class="role r1" x="400" y="132">AI/ML Engineer &amp; Full-Stack Developer</text>
+  <text class="role r2" x="400" y="132">React Native &amp; Native Android</text>
+  <text class="role r3" x="400" y="132">Real-Time Voice Agents &amp; RAG</text>
 </svg>
