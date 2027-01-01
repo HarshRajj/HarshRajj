@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 205" role="img" aria-label="Spotter: Plans low-cost fuel stops along a US route from 6,700+ stations. Django REST, NumPy, Leaflet.">
+  <style>
+    text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif} .t{font-size:20px;font-weight:600;fill:#f0f6fc} .d{font-size:14.5px;fill:#9da7b3} .s{font-size:13px;font-weight:600;fill:#36bcf7}
+    path{fill:none;stroke-width:3;stroke-linecap:round} .r{stroke-dasharray:100 100;animation:r 6s linear infinite} .a{fill:#30363d;stroke:#0d1117;stroke-width:2;animation:m 6s infinite} @keyframes r{0%{stroke-dashoffset:100}70%,94%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}} @keyframes m{0%,96%,100%{fill:#30363d}4%,88%{fill:#a371f7}}
+    .a{animation-delay:var(--d,0s)}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}.a{fill:#a371f7}}
+  </style>
+  <clipPath id="c"><rect width="410" height="205" rx="12"/></clipPath>
+  <g clip-path="url(#c)"><rect width="410" height="205" fill="#0d1117"/><rect width="410" height="84" fill="#131a22"/><path d="M30 60C100 10 150 80 215 45S330 15 380 40" stroke="#30363d"/><path class="r" pathLength="100" d="M30 60C100 10 150 80 215 45S330 15 380 40" stroke="#36bcf7"/><circle class="a" cx="30" cy="60" r="6.5" style="--d:0.00s"/><circle class="a" cx="124" cy="47" r="6.5" style="--d:1.05s"/><circle class="a" cx="215" cy="45" r="6.5" style="--d:2.10s"/><circle class="a" cx="303" cy="20" r="6.5" style="--d:3.15s"/><circle class="a" cx="380" cy="40" r="6.5" style="--d:4.20s"/></g>
+  <rect x=".5" y=".5" width="409" height="204" rx="11.5" fill="none" stroke="#30363d"/>
+  <text class="t" x="20" y="115">Spotter</text><path d="M379 112L389 102M381 102h8v8" style="fill:none;stroke:#9da7b3;stroke-width:2;stroke-linecap:round"/>
+  <text class="d" x="20" y="140">Plans low-cost fuel stops along a US route</text><text class="d" x="20" y="160">from 6,700+ stations</text>
+  <text class="s" x="20" y="187">Django REST · NumPy · Leaflet</text>
+</svg>

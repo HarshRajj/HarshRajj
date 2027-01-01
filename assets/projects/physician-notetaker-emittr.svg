@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 205" role="img" aria-label="Physician Notetaker: Turns doctor-patient conversations into structured SOAP notes. scispaCy, DistilBERT, GPT-4o-mini.">
+  <style>
+    text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif} .t{font-size:20px;font-weight:600;fill:#f0f6fc} .d{font-size:14.5px;fill:#9da7b3} .s{font-size:13px;font-weight:600;fill:#36bcf7}
+    .k{font-size:24px;font-weight:700;fill:#f0f6fc;text-anchor:middle} .a{fill:#161b22;stroke:#30363d;stroke-width:2;animation:m 6s infinite} @keyframes m{0%,30%,100%{fill:#161b22;stroke:#30363d}5%,22%{fill:#12303f;stroke:#36bcf7}}
+    .a{animation-delay:var(--d,0s)}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <clipPath id="c"><rect width="410" height="205" rx="12"/></clipPath>
+  <g clip-path="url(#c)"><rect width="410" height="205" fill="#0d1117"/><rect width="410" height="84" fill="#131a22"/><rect class="a" x="87" y="17" width="50" height="50" rx="9" style="--d:0.00s"/><text class="k" x="112" y="51">S</text><rect class="a" x="149" y="17" width="50" height="50" rx="9" style="--d:1.50s"/><text class="k" x="174" y="51">O</text><rect class="a" x="211" y="17" width="50" height="50" rx="9" style="--d:3.00s"/><text class="k" x="236" y="51">A</text><rect class="a" x="273" y="17" width="50" height="50" rx="9" style="--d:4.50s"/><text class="k" x="298" y="51">P</text></g>
+  <rect x=".5" y=".5" width="409" height="204" rx="11.5" fill="none" stroke="#30363d"/>
+  <text class="t" x="20" y="115">Physician Notetaker</text><path d="M379 112L389 102M381 102h8v8" style="fill:none;stroke:#9da7b3;stroke-width:2;stroke-linecap:round"/>
+  <text class="d" x="20" y="140">Turns doctor-patient conversations into</text><text class="d" x="20" y="160">structured SOAP notes</text>
+  <text class="s" x="20" y="187">scispaCy · DistilBERT · GPT-4o-mini</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 205" role="img" aria-label="Hospital AI Assistant: Voice and chat agent over a RAG knowledge base, with booking by voice, text or UI. Next.js, FastAPI, LiveKit, LlamaIndex.">
+  <style>
+    text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif} .t{font-size:20px;font-weight:600;fill:#f0f6fc} .d{font-size:14.5px;fill:#9da7b3} .s{font-size:13px;font-weight:600;fill:#36bcf7}
+    path{fill:none;stroke-width:2.5;stroke-linejoin:round} .a{stroke-dasharray:22 100;animation:m 5s linear infinite} @keyframes m{from{stroke-dashoffset:22}to{stroke-dashoffset:-100}}
+    .a{animation-delay:var(--d,0s)}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}.a{stroke-dasharray:none}}
+  </style>
+  <clipPath id="c"><rect width="410" height="205" rx="12"/></clipPath>
+  <g clip-path="url(#c)"><rect width="410" height="205" fill="#0d1117"/><rect width="410" height="84" fill="#131a22"/><path d="M0 46H120l10-6 10 6h14l6 8 12-36 12 48 8-20h16l10-8 10 8H410" stroke="#30363d"/><path class="a" pathLength="100" d="M0 46H120l10-6 10 6h14l6 8 12-36 12 48 8-20h16l10-8 10 8H410" stroke="#36bcf7"/></g>
+  <rect x=".5" y=".5" width="409" height="204" rx="11.5" fill="none" stroke="#30363d"/>
+  <text class="t" x="20" y="115">Hospital AI Assistant</text><path d="M379 112L389 102M381 102h8v8" style="fill:none;stroke:#9da7b3;stroke-width:2;stroke-linecap:round"/>
+  <text class="d" x="20" y="140">Voice and chat agent over a RAG knowledge</text><text class="d" x="20" y="160">base, with booking by voice, text or UI</text>
+  <text class="s" x="20" y="187">Next.js · FastAPI · LiveKit · LlamaIndex</text>
+</svg>

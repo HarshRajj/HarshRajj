@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 205" role="img" aria-label="WeaponWise: Defense inventory tracking with real-time dashboards. React, Supabase, Chart.js.">
+  <style>
+    text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif} .t{font-size:20px;font-weight:600;fill:#f0f6fc} .d{font-size:14.5px;fill:#9da7b3} .s{font-size:13px;font-weight:600;fill:#36bcf7}
+    .a{transform-box:fill-box;transform-origin:left;transform:scaleX(.8);animation:m 4s ease-in-out infinite alternate} @keyframes m{from{transform:scaleX(.3)}to{transform:scaleX(.92)}}
+    .a{animation-delay:var(--d,0s)}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <clipPath id="c"><rect width="410" height="205" rx="12"/></clipPath>
+  <g clip-path="url(#c)"><rect width="410" height="205" fill="#0d1117"/><rect width="410" height="84" fill="#131a22"/><rect x="20" y="14" width="370" height="8" rx="4" fill="#21262d"/><rect class="a" x="20" y="14" width="370" height="8" rx="4" fill="#36bcf7" style="--d:0.00s"/><rect x="20" y="30" width="370" height="8" rx="4" fill="#21262d"/><rect class="a" x="20" y="30" width="370" height="8" rx="4" fill="#a371f7" style="--d:-1.30s"/><rect x="20" y="46" width="370" height="8" rx="4" fill="#21262d"/><rect class="a" x="20" y="46" width="370" height="8" rx="4" fill="#36bcf7" style="--d:-2.60s"/><rect x="20" y="62" width="370" height="8" rx="4" fill="#21262d"/><rect class="a" x="20" y="62" width="370" height="8" rx="4" fill="#a371f7" style="--d:-3.90s"/></g>
+  <rect x=".5" y=".5" width="409" height="204" rx="11.5" fill="none" stroke="#30363d"/>
+  <text class="t" x="20" y="115">WeaponWise</text><path d="M379 112L389 102M381 102h8v8" style="fill:none;stroke:#9da7b3;stroke-width:2;stroke-linecap:round"/>
+  <text class="d" x="20" y="140">Defense inventory tracking with</text><text class="d" x="20" y="160">real-time dashboards</text>
+  <text class="s" x="20" y="187">React · Supabase · Chart.js</text>
+</svg>

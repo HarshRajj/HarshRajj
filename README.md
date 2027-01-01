@@ -11,6 +11,8 @@
 
 **🤝 Open to collaborations, freelance projects, and innovative AI ventures!**
 
+[About](#-about-me) &nbsp;•&nbsp; [Onpoint](#-currently-at-onpoint) &nbsp;•&nbsp; [Tech](#%EF%B8%8F-tech-arsenal) &nbsp;•&nbsp; [Projects](#-featured-projects) &nbsp;•&nbsp; [Stats](#-github-analytics)
+
 </div>
 
 ## 🎯 About Me
@@ -25,14 +27,24 @@ When I'm not coding, you'll find me **teaching mathematics and physics** or expr
 
 Building a rewards and payments app across mobile, web and backend.
 
-- **Onpoint Assistant (Android):** Kotlin, AccessibilityService, WindowManager overlays, Quick Settings tile, EncryptedSharedPreferences, Expo Modules API
-- **Pay through Onpoint:** React Native, FastAPI, payment gateway integration, checkout and refund states, map pin clustering, PostGIS
-- **App performance optimization:** API aggregation, asyncio, Server-Timing, Android baseline profiles, React Query caching, startup tracing
-- **Search:** PostgreSQL full-text search, tsvector ranking, pg_trgm, fuzzy matching
-- **Rate limiting:** Redis, sliding window log, distributed limits, live configuration
-- **Install attribution:** Kotlin native module, Play Install Referrer, campaign tracking, row-level locking
-- **Blog CMS:** Next.js, Prisma, draft versioning, autosave, optimistic concurrency
-- **End-to-end testing:** Maestro, Android emulator, GitHub Actions, native build caching
+<table>
+<tr>
+<td width="50%" valign="top"><b>Onpoint Assistant (Android)</b><br><code>Kotlin</code> <code>AccessibilityService</code> <code>WindowManager&nbsp;overlays</code> <code>Quick&nbsp;Settings&nbsp;tile</code> <code>EncryptedSharedPreferences</code> <code>Expo&nbsp;Modules&nbsp;API</code></td>
+<td width="50%" valign="top"><b>Pay through Onpoint</b><br><code>React&nbsp;Native</code> <code>FastAPI</code> <code>payment&nbsp;gateway&nbsp;integration</code> <code>checkout&nbsp;and&nbsp;refund&nbsp;states</code> <code>map&nbsp;pin&nbsp;clustering</code> <code>PostGIS</code></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>App performance optimization</b><br><code>API&nbsp;aggregation</code> <code>asyncio</code> <code>Server-Timing</code> <code>Android&nbsp;baseline&nbsp;profiles</code> <code>React&nbsp;Query&nbsp;caching</code> <code>startup&nbsp;tracing</code></td>
+<td width="50%" valign="top"><b>Search</b><br><code>PostgreSQL&nbsp;full-text&nbsp;search</code> <code>tsvector&nbsp;ranking</code> <code>pg_trgm</code> <code>fuzzy&nbsp;matching</code></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>Rate limiting</b><br><code>Redis</code> <code>sliding&nbsp;window&nbsp;log</code> <code>distributed&nbsp;limits</code> <code>live&nbsp;configuration</code></td>
+<td width="50%" valign="top"><b>Install attribution</b><br><code>Kotlin&nbsp;native&nbsp;module</code> <code>Play&nbsp;Install&nbsp;Referrer</code> <code>campaign&nbsp;tracking</code> <code>row-level&nbsp;locking</code></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>Blog CMS</b><br><code>Next.js</code> <code>Prisma</code> <code>draft&nbsp;versioning</code> <code>autosave</code> <code>optimistic&nbsp;concurrency</code></td>
+<td width="50%" valign="top"><b>End-to-end testing</b><br><code>Maestro</code> <code>Android&nbsp;emulator</code> <code>GitHub&nbsp;Actions</code> <code>native&nbsp;build&nbsp;caching</code></td>
+</tr>
+</table>
 
 ## 🛠️ Tech Arsenal
 
@@ -70,6 +82,21 @@ What happens when you talk to my [voice agent](https://github.com/HarshRajj/voic
 
 <img src="assets/voice-agent.svg" width="100%" alt="Voice agent pipeline: listen with Deepgram, search with Pinecone, think with Llama 3.1, speak with Cartesia.">
 
+Click a card to open the project:
+
+<p align="center">
+<a href="https://github.com/HarshRajj/hospital-assistant"><img src="assets/projects/hospital-assistant.svg" width="410" alt="Hospital AI Assistant: Voice and chat agent over a RAG knowledge base, with booking by voice, text or UI. Next.js, FastAPI, LiveKit, LlamaIndex."></a>
+<a href="https://github.com/HarshRajj/voice-ai-orch"><img src="assets/projects/voice-ai-orch.svg" width="410" alt="Voice AI Orchestration: Real-time voice agent that answers from your documents and shows its sources. LiveKit, Pinecone, Llama 3.1, Cartesia."></a>
+<a href="https://github.com/HarshRajj/ai-assistant-ollive"><img src="assets/projects/ai-assistant-ollive.svg" width="410" alt="Ollive AI Benchmarking Arena: GPT-4o-mini and Qwen 2.5 side by side, with layered guardrails and LLM-as-judge scoring. Python, Streamlit, LangChain."></a>
+<a href="https://github.com/HarshRajj/spotter"><img src="assets/projects/spotter.svg" width="410" alt="Spotter: Plans low-cost fuel stops along a US route from 6,700+ stations. Django REST, NumPy, Leaflet."></a>
+<a href="https://github.com/HarshRajj/physician-notetaker-emittr"><img src="assets/projects/physician-notetaker-emittr.svg" width="410" alt="Physician Notetaker: Turns doctor-patient conversations into structured SOAP notes. scispaCy, DistilBERT, GPT-4o-mini."></a>
+<a href="https://github.com/HarshRajj/weaponwise-defma"><img src="assets/projects/weaponwise-defma.svg" width="410" alt="WeaponWise: Defense inventory tracking with real-time dashboards. React, Supabase, Chart.js."></a>
+</p>
+
+<details>
+<summary><b>How each one works</b></summary>
+<br>
+
 | Project | How it works | Stack |
 |---|---|---|
 | **[Hospital AI Assistant](https://github.com/HarshRajj/hospital-assistant)** | WebRTC voice agent and chat over a RAG knowledge base, with appointment booking by voice, text or UI | Next.js, FastAPI, LiveKit, LlamaIndex |
@@ -78,6 +105,8 @@ What happens when you talk to my [voice agent](https://github.com/HarshRajj/voic
 | **[Spotter](https://github.com/HarshRajj/spotter)** | Route fuel optimizer over 6,700+ stations: bounding-box SQL filter, vectorized haversine distances, then a greedy pass to pick stops | Django REST Framework, NumPy, Leaflet |
 | **[Physician Notetaker](https://github.com/HarshRajj/physician-notetaker-emittr)** | Clinical NLP pipeline: local entity extraction and zero-shot sentiment, then LLM-generated SOAP notes | scispaCy, DistilBERT, GPT-4o-mini |
 | **[WeaponWise](https://github.com/HarshRajj/weaponwise-defma)** | Defense inventory tracking with real-time dashboards | React, Supabase, Chart.js |
+
+</details>
 
 ## 📊 GitHub Analytics
 
