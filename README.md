@@ -17,11 +17,17 @@
 
 ## 🎯 About Me
 
-I build products end to end: **React Native** and **native Android** on mobile, **Next.js** on the web, and async **Python** services on **PostgreSQL** and **Redis**. On the AI side, I build **real-time voice agents** and **RAG systems**.
+<img align="right" src="assets/coding.svg" width="360" alt="Animated illustration of a developer coding at a desk with two screens">
 
-When I'm not coding, you'll find me **teaching mathematics and physics** or expressing creativity through **drawing** 🎨
+- 💼 Building a rewards and payments app at **Onpoint**
+- 📱 I work with **React Native**, **native Android**, **Next.js** and async **Python**
+- 🎙️ On the AI side, I build **real-time voice agents** and **RAG systems**
+- 🌱 Currently exploring **multi-modal AI** and **advanced RAG**
+- 💬 Ask me about **voice AI, FastAPI, React Native or app performance**
+- 📫 Reach me at **harshrajj04@gmail.com**
+- ⚡ Off the keyboard: **teaching maths**, **physics** and **drawing**
 
-> 💡 **Currently exploring:** Advanced RAG systems, Multi-modal AI, and Real-time voice processing
+<br clear="both">
 
 ## 💼 Currently at Onpoint
 
@@ -49,32 +55,35 @@ Building a rewards and payments app across mobile, web and backend.
 ## 🛠️ Tech Arsenal
 
 ### 🤖 AI and Machine Learning
-![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python)
-![LangChain](https://img.shields.io/badge/LangChain-161B22?style=flat-square&logo=chainlink&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-161B22?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyBmaWxsPSIjRkZGRkZGIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BT3BlbkFJPC90aXRsZT48cGF0aCBkPSJNMjIuMjgxOSA5LjgyMTFhNS45ODQ3IDUuOTg0NyAwIDAgMC0uNTE1Ny00LjkxMDggNi4wNDYyIDYuMDQ2MiAwIDAgMC02LjUwOTgtMi45QTYuMDY1MSA2LjA2NTEgMCAwIDAgNC45ODA3IDQuMTgxOGE1Ljk4NDcgNS45ODQ3IDAgMCAwLTMuOTk3NyAyLjkgNi4wNDYyIDYuMDQ2MiAwIDAgMCAuNzQyNyA3LjA5NjYgNS45OCA1Ljk4IDAgMCAwIC41MTEgNC45MTA3IDYuMDUxIDYuMDUxIDAgMCAwIDYuNTE0NiAyLjkwMDFBNS45ODQ3IDUuOTg0NyAwIDAgMCAxMy4yNTk5IDI0YTYuMDU1NyA2LjA1NTcgMCAwIDAgNS43NzE4LTQuMjA1OCA1Ljk4OTQgNS45ODk0IDAgMCAwIDMuOTk3Ny0yLjkwMDEgNi4wNTU3IDYuMDU1NyAwIDAgMC0uNzQ3NS03LjA3Mjl6bS05LjAyMiAxMi42MDgxYTQuNDc1NSA0LjQ3NTUgMCAwIDEtMi44NzY0LTEuMDQwOGwuMTQxOS0uMDgwNCA0Ljc3ODMtMi43NTgyYS43OTQ4Ljc5NDggMCAwIDAgLjM5MjctLjY4MTN2LTYuNzM2OWwyLjAyIDEuMTY4NmEuMDcxLjA3MSAwIDAgMSAuMDM4LjA1MnY1LjU4MjZhNC41MDQgNC41MDQgMCAwIDEtNC40OTQ1IDQuNDk0NHptLTkuNjYwNy00LjEyNTRhNC40NzA4IDQuNDcwOCAwIDAgMS0uNTM0Ni0zLjAxMzdsLjE0Mi4wODUyIDQuNzgzIDIuNzU4MmEuNzcxMi43NzEyIDAgMCAwIC43ODA2IDBsNS44NDI4LTMuMzY4NXYyLjMzMjRhLjA4MDQuMDgwNCAwIDAgMS0uMDMzMi4wNjE1TDkuNzQgMTkuOTUwMmE0LjQ5OTIgNC40OTkyIDAgMCAxLTYuMTQwOC0xLjY0NjR6TTIuMzQwOCA3Ljg5NTZhNC40ODUgNC40ODUgMCAwIDEgMi4zNjU1LTEuOTcyOFYxMS42YS43NjY0Ljc2NjQgMCAwIDAgLjM4NzkuNjc2NWw1LjgxNDQgMy4zNTQzLTIuMDIwMSAxLjE2ODVhLjA3NTcuMDc1NyAwIDAgMS0uMDcxIDBsLTQuODMwMy0yLjc4NjVBNC41MDQgNC41MDQgMCAwIDEgMi4zNDA4IDcuODcyem0xNi41OTYzIDMuODU1OEwxMy4xMDM4IDguMzY0IDE1LjExOTIgNy4yYS4wNzU3LjA3NTcgMCAwIDEgLjA3MSAwbDQuODMwMyAyLjc5MTNhNC40OTQ0IDQuNDk0NCAwIDAgMS0uNjc2NSA4LjEwNDJ2LTUuNjc3MmEuNzkuNzkgMCAwIDAtLjQwNy0uNjY3em0yLjAxMDctMy4wMjMxbC0uMTQyLS4wODUyLTQuNzczNS0yLjc4MThhLjc3NTkuNzc1OSAwIDAgMC0uNzg1NCAwTDkuNDA5IDkuMjI5N1Y2Ljg5NzRhLjA2NjIuMDY2MiAwIDAgMSAuMDI4NC0uMDYxNWw0LjgzMDMtMi43ODY2YTQuNDk5MiA0LjQ5OTIgMCAwIDEgNi42ODAyIDQuNjZ6TTguMzA2NSAxMi44NjNsLTIuMDItMS4xNjM4YS4wODA0LjA4MDQgMCAwIDEtLjAzOC0uMDU2N1Y2LjA3NDJhNC40OTkyIDQuNDk5MiAwIDAgMSA3LjM3NTctMy40NTM3bC0uMTQyLjA4MDVMOC43MDQgNS40NTlhLjc5NDguNzk0OCAwIDAgMC0uMzkyNy42ODEzem0xLjA5NzYtMi4zNjU0bDIuNjAyLTEuNDk5OCAyLjYwNjkgMS40OTk4djIuOTk5NGwtMi41OTc0IDEuNDk5Ny0yLjYwNjctMS40OTk3WiIvPjwvc3ZnPg%3D%3D)
-![LiveKit](https://img.shields.io/badge/LiveKit-161B22?style=flat-square&logo=webrtc&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-161B22?style=flat-square)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-161B22?style=flat-square&logo=tensorflow)
+
+<a href="https://python.org"><img src="assets/tech/python.svg" width="84" alt="Python" title="Python"></a>
+<a href="https://langchain.com"><img src="assets/tech/langchain.svg" width="84" alt="LangChain" title="LangChain"></a>
+<a href="https://openai.com"><img src="assets/tech/openai.svg" width="84" alt="OpenAI" title="OpenAI"></a>
+<a href="https://livekit.io"><img src="assets/tech/livekit.svg" width="84" alt="LiveKit" title="LiveKit"></a>
+<a href="https://pinecone.io"><img src="assets/tech/pinecone.svg" width="84" alt="Pinecone" title="Pinecone"></a>
+<a href="https://tensorflow.org"><img src="assets/tech/tensorflow.svg" width="84" alt="TensorFlow" title="TensorFlow"></a>
 
 ### 📱 Mobile
-![React Native](https://img.shields.io/badge/React_Native-161B22?style=flat-square&logo=react)
-![Expo](https://img.shields.io/badge/Expo-161B22?style=flat-square&logo=expo&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-161B22?style=flat-square&logo=kotlin)
+
+<a href="https://reactnative.dev"><img src="assets/tech/reactnative.svg" width="84" alt="React Native" title="React Native"></a>
+<a href="https://expo.dev"><img src="assets/tech/expo.svg" width="84" alt="Expo" title="Expo"></a>
+<a href="https://kotlinlang.org"><img src="assets/tech/kotlin.svg" width="84" alt="Kotlin" title="Kotlin"></a>
 
 ### 💻 Full-Stack Development
-![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react)
-![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript)
-![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript)
-![Next.js](https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi)
-![Supabase](https://img.shields.io/badge/Supabase-161B22?style=flat-square&logo=supabase)
-![Django](https://img.shields.io/badge/Django-161B22?style=flat-square&logo=django)
-![Flask](https://img.shields.io/badge/Flask-161B22?style=flat-square&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=36BCF7)
-![Redis](https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis)
-![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb)
-![MySQL](https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=36BCF7)
-![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git)
+
+<a href="https://react.dev"><img src="assets/tech/react.svg" width="84" alt="React" title="React"></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="assets/tech/javascript.svg" width="84" alt="JavaScript" title="JavaScript"></a>
+<a href="https://typescriptlang.org"><img src="assets/tech/typescript.svg" width="84" alt="TypeScript" title="TypeScript"></a>
+<a href="https://nextjs.org"><img src="assets/tech/nextjs.svg" width="84" alt="Next.js" title="Next.js"></a>
+<a href="https://fastapi.tiangolo.com"><img src="assets/tech/fastapi.svg" width="84" alt="FastAPI" title="FastAPI"></a>
+<a href="https://supabase.com"><img src="assets/tech/supabase.svg" width="84" alt="Supabase" title="Supabase"></a>
+<a href="https://djangoproject.com"><img src="assets/tech/django.svg" width="84" alt="Django" title="Django"></a>
+<a href="https://flask.palletsprojects.com"><img src="assets/tech/flask.svg" width="84" alt="Flask" title="Flask"></a>
+<a href="https://postgresql.org"><img src="assets/tech/postgresql.svg" width="84" alt="PostgreSQL" title="PostgreSQL"></a>
+<a href="https://redis.io"><img src="assets/tech/redis.svg" width="84" alt="Redis" title="Redis"></a>
+<a href="https://mongodb.com"><img src="assets/tech/mongodb.svg" width="84" alt="MongoDB" title="MongoDB"></a>
+<a href="https://mysql.com"><img src="assets/tech/mysql.svg" width="84" alt="MySQL" title="MySQL"></a>
+<a href="https://git-scm.com"><img src="assets/tech/git.svg" width="84" alt="Git" title="Git"></a>
 
 ## 🚀 Featured Projects
 
