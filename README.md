@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Hey, I'm Harsh Raj. AI/ML Engineer and Full-Stack Developer.">
+<img src="assets/header.svg" width="100%" alt="Hey, I'm Harsh Raj. Software Engineer.">
 
 *Building the future, one intelligent system at a time*
 
