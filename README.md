@@ -34,11 +34,14 @@ When I'm not coding, you'll find me **teaching mathematics and physics** or expr
 
 Building a rewards and payments app across mobile, web and backend.
 
-- **Backend:** async FastAPI and SQLAlchemy on PostgreSQL, covering payment status and refund handling, row-level locking for concurrent writes, trigram (`pg_trgm`) fuzzy search, and sliding-window rate limiting on Redis
-- **Mobile:** React Native (Expo) with native Android modules in Kotlin, clustered maps with area search, and persisted React Query caching
-- **Performance:** merged the app's startup requests into a single bootstrap endpoint, shipped an Android baseline profile, and instrumented each phase of launch
-- **Web and admin:** Next.js, TypeScript and Prisma, with role-based access control and autosave built on optimistic concurrency
-- **Testing:** Maestro end-to-end flows on an Android emulator in GitHub Actions, plus pytest suites for the backend
+- **Onpoint Assistant (Android):** Kotlin, AccessibilityService, WindowManager overlays, Quick Settings tile, EncryptedSharedPreferences, Expo Modules API
+- **Pay through Onpoint:** React Native, FastAPI, payment gateway integration, checkout and refund states, map pin clustering, PostGIS
+- **App performance optimization:** API aggregation, asyncio, Server-Timing, Android baseline profiles, React Query caching, startup tracing
+- **Search:** PostgreSQL full-text search, tsvector ranking, pg_trgm, fuzzy matching
+- **Rate limiting:** Redis, sliding window log, distributed limits, live configuration
+- **Install attribution:** Kotlin native module, Play Install Referrer, campaign tracking, row-level locking
+- **Blog CMS:** Next.js, Prisma, draft versioning, autosave, optimistic concurrency
+- **End-to-end testing:** Maestro, Android emulator, GitHub Actions, native build caching
 
 ---
 
@@ -79,8 +82,8 @@ Building a rewards and payments app across mobile, web and backend.
 | Project | How it works | Stack |
 |---|---|---|
 | **[Hospital AI Assistant](https://github.com/HarshRajj/hospital-assistant)** | WebRTC voice agent and chat over a RAG knowledge base, with appointment booking by voice, text or UI | Next.js, FastAPI, LiveKit, LlamaIndex |
-| **[Voice AI Orchestration](https://github.com/HarshRajj/voice-ai-orch)** | Streaming STT → RAG → LLM → TTS pipeline that shows its retrieved sources and skips retrieval for small talk | LiveKit, Deepgram, GPT-4o, Cartesia, Pinecone |
-| **[Ollive AI Benchmarking Arena](https://github.com/HarshRajj/ai-assistant-ollive)** | Side-by-side benchmark of GPT-4o-mini and Qwen 2.5, with three-layer guardrails (pattern, semantic, LLM) and LLM-as-judge scoring | Python, Streamlit, LangChain |
+| **[Voice AI Orchestration](https://github.com/HarshRajj/voice-ai-orch)** | Streaming STT → RAG → LLM → TTS pipeline that shows its retrieved sources and skips retrieval for small talk | LiveKit, Deepgram, Llama 3.1 (Cerebras), Cartesia, Pinecone |
+| **[Ollive AI Benchmarking Arena](https://github.com/HarshRajj/ai-assistant-ollive)** | Side-by-side benchmark of GPT-4o-mini and Qwen 2.5, with three-layer guardrails (regex patterns, intent keywords, LLM classifier) and LLM-as-judge scoring | Python, Streamlit, LangChain |
 | **[Spotter](https://github.com/HarshRajj/spotter)** | Route fuel optimizer over 6,700+ stations: bounding-box SQL filter, vectorized haversine distances, then a greedy pass to pick stops | Django REST Framework, NumPy, Leaflet |
 | **[Physician Notetaker](https://github.com/HarshRajj/physician-notetaker-emittr)** | Clinical NLP pipeline: local entity extraction and zero-shot sentiment, then LLM-generated SOAP notes | scispaCy, DistilBERT, GPT-4o-mini |
 | **[WeaponWise](https://github.com/HarshRajj/weaponwise-defma)** | Defense inventory tracking with real-time dashboards | React, Supabase, Chart.js |
