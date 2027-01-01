@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Harsh Raj. Software Engineer · Mobile · Backend · Voice AI">
+<img src="assets/banner.svg" width="100%" alt="Harsh Raj. Software Engineer · Mobile · Backend · Voice AI">
 
 <img src="assets/typing.svg" width="100%" alt="React Native apps with native Kotlin modules. Async FastAPI backends on PostgreSQL and Redis. Real-time voice agents with RAG.">
 
@@ -141,6 +141,6 @@ Click a card to open the project:
 
 <div align="center">
 
-<img src="assets/footer.svg" width="100%" alt="">
+<img src="assets/wave.svg" width="100%" alt="">
 
 </div>
