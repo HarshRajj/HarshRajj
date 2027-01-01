@@ -22,31 +22,52 @@
 
 ## 🎯 About Me
 
-I'm a passionate technologist who thrives at the intersection of **Artificial Intelligence** and **Real-World Applications**. From crafting sophisticated **Voice AI Agents** to building **full-stack applications**[...]
- 
+I build products end to end: **React Native** and **native Android** on mobile, **Next.js** on the web, and async **Python** services on **PostgreSQL** and **Redis**. On the AI side, I build **real-time voice agents** and **RAG systems**.
+
 When I'm not coding, you'll find me **teaching mathematics and physics** or expressing creativity through **drawing** 🎨
 
 > 💡 **Currently exploring:** Advanced RAG systems, Multi-modal AI, and Real-time voice processing
 
 ---
 
-## 🛠️ Tech Arsenal
+## 💼 Currently at Onpoint
 
-<div>
+Building a rewards and payments app across mobile, web and backend.
+
+- **Backend:** async FastAPI and SQLAlchemy on PostgreSQL, covering payment status and refund handling, row-level locking for concurrent writes, trigram (`pg_trgm`) fuzzy search, and sliding-window rate limiting on Redis
+- **Mobile:** React Native (Expo) with native Android modules in Kotlin, clustered maps with area search, and persisted React Query caching
+- **Performance:** merged the app's startup requests into a single bootstrap endpoint, shipped an Android baseline profile, and instrumented each phase of launch
+- **Web and admin:** Next.js, TypeScript and Prisma, with role-based access control and autosave built on optimistic concurrency
+- **Testing:** Maestro end-to-end flows on an Android emulator in GitHub Actions, plus pytest suites for the backend
+
+---
+
+## 🛠️ Tech Arsenal
 
 ### 🤖 AI and Machine Learning
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![LiveKit](https://img.shields.io/badge/LiveKit-FF6B6B?style=for-the-badge&logo=webrtc&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+
+### 📱 Mobile
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 
 ### 💻 Full-Stack Development
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -55,44 +76,19 @@ When I'm not coding, you'll find me **teaching mathematics and physics** or expr
 
 ## 🚀 Featured Projects
 
-<details>
-  <summary><span style="font-size:1.2em; font-weight:bold;">Hosipital Voice Agent (Rag)</span></summary>
-  <p>
-    Real-time voice AI with advanced RAG, voice interaction, and document querying.<br>
-    <a href="https://github.com/HarshRajj/" target="_blank">View on GitHub</a>
-  </p>
-</details>
-
-<details>
-  <summary><span style="font-size:1.2em; font-weight:bold;">WeaponWise Defense Management System</span></summary>
-  <p>
-    Full-stack defense inventory tracking with real-time dashboards and automation.<br>
-    <a href="https://github.com/HarshRajj/weaponwise-defma" target="_blank">View on GitHub</a>
-  </p>
-</details>
-
-<details>
-  <summary><span style="font-size:1.2em; font-weight:bold;">FastAPI Notes Application</span></summary>
-  <p>
-    Modern FastAPI backend for efficient note management and RESTful APIs.<br>
-    <a href="https://github.com/HarshRajj/fastapi-notes-app" target="_blank">View on GitHub</a>
-  </p>
-</details>
+| Project | How it works | Stack |
+|---|---|---|
+| **[Hospital AI Assistant](https://github.com/HarshRajj/hospital-assistant)** | WebRTC voice agent and chat over a RAG knowledge base, with appointment booking by voice, text or UI | Next.js, FastAPI, LiveKit, LlamaIndex |
+| **[Voice AI Orchestration](https://github.com/HarshRajj/voice-ai-orch)** | Streaming STT → RAG → LLM → TTS pipeline that shows its retrieved sources and skips retrieval for small talk | LiveKit, Deepgram, GPT-4o, Cartesia, Pinecone |
+| **[Ollive AI Benchmarking Arena](https://github.com/HarshRajj/ai-assistant-ollive)** | Side-by-side benchmark of GPT-4o-mini and Qwen 2.5, with three-layer guardrails (pattern, semantic, LLM) and LLM-as-judge scoring | Python, Streamlit, LangChain |
+| **[Spotter](https://github.com/HarshRajj/spotter)** | Route fuel optimizer over 6,700+ stations: bounding-box SQL filter, vectorized haversine distances, then a greedy pass to pick stops | Django REST Framework, NumPy, Leaflet |
+| **[Physician Notetaker](https://github.com/HarshRajj/physician-notetaker-emittr)** | Clinical NLP pipeline: local entity extraction and zero-shot sentiment, then LLM-generated SOAP notes | scispaCy, DistilBERT, GPT-4o-mini |
+| **[WeaponWise](https://github.com/HarshRajj/weaponwise-defma)** | Defense inventory tracking with real-time dashboards | React, Supabase, Chart.js |
 
 ---
 
 ## 📊 GitHub Analytics
 
-<table align = "center">
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=HarshRajj&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&count_private=true" />
-    </td>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshRajj&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=8" />
-    </td>
-  </tr>
-</table>
 <div align = "center">
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=HarshRajj&theme=tokyonight&hide_border=true&background=0D1117)
@@ -108,23 +104,5 @@ When I'm not coding, you'll find me **teaching mathematics and physics** or expr
 > *"Support is a silent promise through thicks and thins, always."*
 
 *I believe in creating technology that empowers and supports others, building bridges between complex AI and real-world solutions.*
-
-</div>
-
----
-
-## 🏆 GitHub Achievements
-
-<div>
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=HarshRajj&theme=tokyonight&no-frame=true&column=9&margin-w=15&margin-h=15)
-
-</div>
-
-
----
-
-<div align="center">
-*Last updated: August 2025*
 
 </div>
