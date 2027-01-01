@@ -1,59 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 40" role="presentation">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 60" role="presentation">
   <style>
-    .bar { transform-origin: center; }
-    .bar { fill: url(#g); transform-box: fill-box; animation: beat 2s ease-in-out infinite alternate; animation-delay: var(--d, 0s); }
-    @keyframes beat { from { transform: scaleY(.25); } }
-    @media (prefers-reduced-motion: reduce) { .bar { animation: none; } }
+    .w { fill: url(#g); animation: drift 18s linear infinite; } .b { opacity: .45; animation-duration: 26s; animation-direction: reverse; }
+    @keyframes drift { to { transform: translateX(-800px); } }
+    @media (prefers-reduced-motion: reduce) { .w { animation: none; } }
   </style>
-  <defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" x2="800" y1="0" y2="0"><stop stop-color="#36bcf7"/><stop offset="1" stop-color="#a371f7"/></linearGradient></defs>
-    <rect class="bar" x="4" y="15" width="8" height="10" rx="3" style="--d:-0.0s;animation-duration:1.4s"/>
-    <rect class="bar" x="20" y="9" width="8" height="22" rx="3" style="--d:-1.4s;animation-duration:2.4s"/>
-    <rect class="bar" x="36" y="5" width="8" height="30" rx="3" style="--d:-2.8s;animation-duration:2.0s"/>
-    <rect class="bar" x="52" y="5" width="8" height="29" rx="3" style="--d:-0.4s;animation-duration:1.6s"/>
-    <rect class="bar" x="68" y="9" width="8" height="23" rx="3" style="--d:-1.8s;animation-duration:2.6s"/>
-    <rect class="bar" x="84" y="13" width="8" height="15" rx="3" style="--d:-3.2s;animation-duration:2.2s"/>
-    <rect class="bar" x="100" y="14" width="8" height="11" rx="3" style="--d:-0.8s;animation-duration:1.8s"/>
-    <rect class="bar" x="116" y="14" width="8" height="12" rx="3" style="--d:-2.2s;animation-duration:1.4s"/>
-    <rect class="bar" x="132" y="14" width="8" height="12" rx="3" style="--d:-3.6s;animation-duration:2.4s"/>
-    <rect class="bar" x="148" y="11" width="8" height="17" rx="3" style="--d:-1.2s;animation-duration:2.0s"/>
-    <rect class="bar" x="164" y="11" width="8" height="19" rx="3" style="--d:-2.6s;animation-duration:1.6s"/>
-    <rect class="bar" x="180" y="13" width="8" height="14" rx="3" style="--d:-0.2s;animation-duration:2.6s"/>
-    <rect class="bar" x="196" y="12" width="8" height="16" rx="3" style="--d:-1.6s;animation-duration:2.2s"/>
-    <rect class="bar" x="212" y="7" width="8" height="27" rx="3" style="--d:-3.0s;animation-duration:1.8s"/>
-    <rect class="bar" x="228" y="3" width="8" height="33" rx="3" style="--d:-0.6s;animation-duration:1.4s"/>
-    <rect class="bar" x="244" y="4" width="8" height="32" rx="3" style="--d:-2.0s;animation-duration:2.4s"/>
-    <rect class="bar" x="260" y="8" width="8" height="24" rx="3" style="--d:-3.4s;animation-duration:2.0s"/>
-    <rect class="bar" x="276" y="14" width="8" height="12" rx="3" style="--d:-1.0s;animation-duration:1.6s"/>
-    <rect class="bar" x="292" y="11" width="8" height="19" rx="3" style="--d:-2.4s;animation-duration:2.6s"/>
-    <rect class="bar" x="308" y="8" width="8" height="24" rx="3" style="--d:-0.0s;animation-duration:2.2s"/>
-    <rect class="bar" x="324" y="9" width="8" height="22" rx="3" style="--d:-1.4s;animation-duration:1.8s"/>
-    <rect class="bar" x="340" y="12" width="8" height="16" rx="3" style="--d:-2.8s;animation-duration:1.4s"/>
-    <rect class="bar" x="356" y="15" width="8" height="11" rx="3" style="--d:-0.4s;animation-duration:2.4s"/>
-    <rect class="bar" x="372" y="15" width="8" height="10" rx="3" style="--d:-1.8s;animation-duration:2.0s"/>
-    <rect class="bar" x="388" y="13" width="8" height="15" rx="3" style="--d:-3.2s;animation-duration:1.6s"/>
-    <rect class="bar" x="404" y="9" width="8" height="21" rx="3" style="--d:-0.8s;animation-duration:2.6s"/>
-    <rect class="bar" x="420" y="7" width="8" height="26" rx="3" style="--d:-2.2s;animation-duration:2.2s"/>
-    <rect class="bar" x="436" y="8" width="8" height="25" rx="3" style="--d:-3.6s;animation-duration:1.8s"/>
-    <rect class="bar" x="452" y="12" width="8" height="17" rx="3" style="--d:-1.2s;animation-duration:1.4s"/>
-    <rect class="bar" x="468" y="12" width="8" height="16" rx="3" style="--d:-2.6s;animation-duration:2.4s"/>
-    <rect class="bar" x="484" y="6" width="8" height="27" rx="3" style="--d:-0.2s;animation-duration:2.0s"/>
-    <rect class="bar" x="500" y="4" width="8" height="33" rx="3" style="--d:-1.6s;animation-duration:1.6s"/>
-    <rect class="bar" x="516" y="5" width="8" height="31" rx="3" style="--d:-3.0s;animation-duration:2.6s"/>
-    <rect class="bar" x="532" y="9" width="8" height="22" rx="3" style="--d:-0.6s;animation-duration:2.2s"/>
-    <rect class="bar" x="548" y="14" width="8" height="12" rx="3" style="--d:-2.0s;animation-duration:1.8s"/>
-    <rect class="bar" x="564" y="13" width="8" height="15" rx="3" style="--d:-3.4s;animation-duration:1.4s"/>
-    <rect class="bar" x="580" y="12" width="8" height="16" rx="3" style="--d:-1.0s;animation-duration:2.4s"/>
-    <rect class="bar" x="596" y="14" width="8" height="12" rx="3" style="--d:-2.4s;animation-duration:2.0s"/>
-    <rect class="bar" x="612" y="14" width="8" height="13" rx="3" style="--d:-0.0s;animation-duration:1.6s"/>
-    <rect class="bar" x="628" y="13" width="8" height="14" rx="3" style="--d:-1.4s;animation-duration:2.6s"/>
-    <rect class="bar" x="644" y="15" width="8" height="10" rx="3" style="--d:-2.8s;animation-duration:2.2s"/>
-    <rect class="bar" x="660" y="11" width="8" height="19" rx="3" style="--d:-0.4s;animation-duration:1.8s"/>
-    <rect class="bar" x="676" y="6" width="8" height="28" rx="3" style="--d:-1.8s;animation-duration:1.4s"/>
-    <rect class="bar" x="692" y="4" width="8" height="32" rx="3" style="--d:-3.2s;animation-duration:2.4s"/>
-    <rect class="bar" x="708" y="6" width="8" height="29" rx="3" style="--d:-0.8s;animation-duration:2.0s"/>
-    <rect class="bar" x="724" y="11" width="8" height="19" rx="3" style="--d:-2.2s;animation-duration:1.6s"/>
-    <rect class="bar" x="740" y="13" width="8" height="14" rx="3" style="--d:-3.6s;animation-duration:2.6s"/>
-    <rect class="bar" x="756" y="8" width="8" height="24" rx="3" style="--d:-1.2s;animation-duration:2.2s"/>
-    <rect class="bar" x="772" y="6" width="8" height="28" rx="3" style="--d:-2.6s;animation-duration:1.8s"/>
-    <rect class="bar" x="788" y="7" width="8" height="25" rx="3" style="--d:-0.2s;animation-duration:1.4s"/>
+  <defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" x2="800" y1="0" y2="0" spreadMethod="repeat"><stop stop-color="#2563eb"/><stop offset=".5" stop-color="#7c3aed"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
+  <path class="w b" d="M0 20Q200 -4 400 20T800 20T1200 20T1600 20V60H0Z"/><path class="w" d="M0 34Q200 54 400 34T800 34T1200 34T1600 34V60H0Z"/>
 </svg>
