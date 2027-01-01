@@ -1,17 +1,13 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Harsh Raj. Software Engineer · Mobile · Backend · Voice AI">
+<img src="assets/hero.svg" width="100%" alt="Hey, I'm Harsh Raj. Software Engineer · Mobile · Backend · Voice AI">
 
-<img src="assets/typing.svg" width="100%" alt="React Native apps with native Kotlin modules. Async FastAPI backends on PostgreSQL and Redis. Real-time voice agents with RAG.">
+*Building the future, one intelligent system at a time*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=30363D&logo=data:image/svg%2bxml;base64,PHN2ZyBmaWxsPSIjZmZmIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BTGlua2VkSW48L3RpdGxlPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D&logoColor=white)](https://www.linkedin.com/in/harshrajj04)
-[![Gmail](https://img.shields.io/badge/Gmail-Contact-D93025?style=for-the-badge&labelColor=30363D&logo=gmail&logoColor=white)](mailto:harshrajj04@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Solve-B45309?style=for-the-badge&labelColor=30363D&logo=leetcode&logoColor=white)](https://leetcode.com/u/HarshRajj/)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-C13584?style=for-the-badge&labelColor=30363D&logo=instagram&logoColor=white)](https://www.instagram.com/harshrajj04)
-
-![Profile views](https://komarev.com/ghpvc/?username=HarshRajj&label=Profile+views&color=7C3AED&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/HarshRajj?style=for-the-badge&label=Followers&labelColor=30363D&color=7C3AED)
-![On GitHub since 2023](https://img.shields.io/badge/On_GitHub-Since_2023-7C3AED?style=for-the-badge&labelColor=30363D)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyBmaWxsPSIjMzZCQ0Y3IiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BTGlua2VkSW48L3RpdGxlPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D)](https://www.linkedin.com/in/harshrajj04)
+[![Instagram](https://img.shields.io/badge/Instagram-161B22?style=for-the-badge&logo=instagram&logoColor=36BCF7)](https://www.instagram.com/harshrajj04)
+[![LeetCode](https://img.shields.io/badge/LeetCode-161B22?style=for-the-badge&logo=leetcode&logoColor=36BCF7)](https://leetcode.com/u/HarshRajj/)
+[![Email](https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=36BCF7)](mailto:harshrajj04@gmail.com)
 
 **🤝 Open to collaborations, freelance projects, and innovative AI ventures!**
 
@@ -141,6 +137,8 @@ Click a card to open the project:
 
 <div align="center">
 
-<img src="assets/wave.svg" width="100%" alt="">
+![Profile views](https://komarev.com/ghpvc/?username=HarshRajj&color=36BCF7&style=flat-square)
+
+<img src="assets/equaliser.svg" width="100%" alt="">
 
 </div>

@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 60" role="presentation">
-  <style>
-    .w { fill: url(#g); animation: drift 18s linear infinite; } .b { opacity: .45; animation-duration: 26s; animation-direction: reverse; }
-    @keyframes drift { to { transform: translateX(-800px); } }
-    @media (prefers-reduced-motion: reduce) { .w { animation: none; } }
-  </style>
-  <defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" x2="800" y1="0" y2="0" spreadMethod="repeat"><stop stop-color="#2563eb"/><stop offset=".5" stop-color="#7c3aed"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
-  <path class="w b" d="M0 20Q200 -4 400 20T800 20T1200 20T1600 20V60H0Z"/><path class="w" d="M0 34Q200 54 400 34T800 34T1200 34T1600 34V60H0Z"/>
-</svg>
